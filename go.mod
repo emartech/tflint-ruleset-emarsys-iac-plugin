@@ -1,4 +1,4 @@
-module github.com/terraform-linters/tflint-ruleset-template
+module github.com/emartech/tflint-ruleset-emarsys-iac-plugin
 
 go 1.24.5
 
