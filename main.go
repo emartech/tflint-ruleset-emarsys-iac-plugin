@@ -9,7 +9,7 @@ import (
 func main() {
 	plugin.Serve(&plugin.ServeOpts{
 		RuleSet: &tflint.BuiltinRuleSet{
-			Name:    "template",
+			Name:    "emarsys-iac-plugin",
 			Version: "0.1.0",
 			Rules: []tflint.Rule{
 				rules.NewTerraformVersionCheckRule(),
